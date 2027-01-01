@@ -839,33 +839,33 @@
   },
   "devDependencies": {
     "@stylistic/eslint-plugin": "^5.10.0",
-    "@types/adm-zip": "^0.5.8",
+    "@types/adm-zip": "^0.6.0",
     "@types/mocha": "10.0.10",
     "@types/node": "^20.11.0",
     "@types/react": "18.3.31",
     "@types/react-dom": "18.3.7",
-    "@types/vscode": "^1.99.0",
+    "@types/vscode": "^1.150.0",
     "@types/ws": "^8.18.2",
     "@vscode/debugprotocol": "1.68.0",
     "@vscode/test-electron": "3.1.0",
     "@vscode/vsce": "^3.9.2",
-    "devtools-protocol": "^0.0.1684464",
+    "devtools-protocol": "^0.0.1783413",
     "esbuild": "^0.28.2",
-    "eslint": "^10.12.0",
+    "eslint": "^10.17.0",
     "mocha": "11.7.6",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.71.1",
+    "typescript-eslint": "^8.79.0",
     "vitest": "^4.1.11"
   },
   "dependencies": {
     "@jridgewell/trace-mapping": "0.3.31",
     "@vscode/codicons": "^0.0.46-36",
-    "adm-zip": "^0.6.1",
+    "adm-zip": "^0.7.2",
     "clsx": "2.1.1",
     "compare-versions": "6.1.1",
     "react": "18.3.1",
     "react-dom": "18.3.1",
-    "ts-blank-space": "0.9.0",
-    "ws": "^8.22.0"
+    "ts-blank-space": "0.10.1",
+    "ws": "^8.23.4"
   }
 }
